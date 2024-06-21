@@ -5,7 +5,7 @@ Neste serviço que será montado, utilizamos o [Ubuntu](https://ubuntu.com/downl
 
 ## Pré-requisitos
 
-****Para instalar o Ubuntu corretamente, seu computador deve atender aos requisitos mínimos de hardware.
+**Para instalar o Ubuntu corretamente, seu computador deve atender aos requisitos mínimos de hardware.**
 
 * Processador dual-core de 2 GHz ou superior
 * 4 GB de memória do sistema
