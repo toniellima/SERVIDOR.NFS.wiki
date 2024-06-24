@@ -19,6 +19,7 @@
 _OBS: 192.168.2.116 é equivalente ao IP do servidor. Adicione o do seu servidor._
 
 ![fstab](https://github.com/toniellima/SERVIDOR.NFS/assets/117127841/495fbf15-e2ff-4f96-96a5-2122aa2154de)
+
 _Salve o arquivo com `Ctrl + O` e tecle `enter`._
 
 # Montar o diretório
